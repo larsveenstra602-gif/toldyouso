@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regels — Maastricht V1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrapper">
+
+    <header>
+        <a href="index.html" class="site-name">Maastricht V1</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="regels.html" class="active">Regels</a>
+            <a href="solliciteren.html">Solliciteren</a>
+            <a href="JOUW_DISCORD_LINK" target="_blank">Discord</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Regels (APV)</h1>
+        <p>Door te spelen op Maastricht V1 ga je akkoord met deze regels.</p>
+
+        <input type="text" id="zoek" placeholder="Zoek een regel...">
+
+        <div class="list-block">
+            <h2>1. Basisregels</h2>
+            <div class="regel">
+                <h3>1.1 RDM (Random Deathmatch)</h3>
+                <p>Spelers aanvallen of doden zonder geldige roleplay-reden is verboden.</p>
+            </div>
+            <div class="regel">
+                <h3>1.2 VDM (Vehicle Deathmatch)</h3>
+                <p>Opzettelijk spelers aanrijden of dienstvoertuigen rammen zonder reden is verboden.</p>
+            </div>
+            <div class="regel">
+                <h3>1.3 Value of Life</h3>
+                <p>Als je onder schot staat of omsingeld bent door Politie, KMar of DSI werk je mee.</p>
+            </div>
+            <div class="regel">
+                <h3>1.4 FailRP & Powergaming</h3>
+                <p>Gedraag je realistisch. Na een zware crash rijd je niet zomaar door.</p>
+            </div>
+        </div>
+
+        <div class="list-block">
+            <h2>2. Communicatie & Levens</h2>
+            <div class="regel">
+                <h3>2.1 Metagaming</h3>
+                <p>Informatie uit Discord of streams gebruiken in de game is verboden.</p>
+            </div>
+            <div class="regel">
+                <h3>2.2 New Life Rule (NLR)</h3>
+                <p>Na je dood ben je het vorige scenario vergeten en blijf je 10 minuten weg van die plek.</p>
+            </div>
+            <div class="regel">
+                <h3>2.3 Combat Logging</h3>
+                <p>De game verlaten tijdens een achtervolging, gevecht of arrestatie geeft direct een ban.</p>
+            </div>
+        </div>
+
+        <div class="list-block">
+            <h2>3. Politie, KMar & DSI</h2>
+            <div class="regel">
+                <h3>3.1 Copbaiting</h3>
+                <p>Eenheden expres uitlokken of nep-meldingen sturen is verboden.</p>
+            </div>
+            <div class="regel">
+                <h3>3.2 Dienstvoertuigen</h3>
+                <p>Voertuigen of wapens stelen van Politie, KMar of DSI zonder geldige reden mag niet.</p>
+            </div>
+            <div class="regel">
+                <h3>3.3 Corruptie</h3>
+                <p>Wapens of informatie doorspelen aan criminelen zonder toestemming van staff is verboden.</p>
+            </div>
+        </div>
+
+        <div class="list-block">
+            <h2>4. Algemeen</h2>
+            <div class="regel">
+                <h3>4.1 Schelden & Discriminatie</h3>
+                <p>Racisme, doxen, bedreigingen en schelden met ziektes betekent een directe permanente ban.</p>
+            </div>
+            <div class="regel">
+                <h3>4.2 Cheats & Bugs</h3>
+                <p>Cheaten of bugs misbruiken is verboden. Meld bugs in een ticket op Discord.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <span>maastrichtv1.nl</span>
+        <span>2026</span>
+    </footer>
+
+</div>
+
+<script>
+    document.getElementById('zoek').addEventListener('input', function() {
+        const q = this.value.toLowerCase();
+        document.querySelectorAll('.regel').forEach(el => {
+            el.style.display = el.textContent.toLowerCase().includes(q) ? 'block' : 'none';
+        });
+    });
+</script>
+</body>
+</html>
